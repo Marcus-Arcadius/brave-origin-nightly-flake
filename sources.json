@@ -1,9 +1,9 @@
 {
-  "version": "1.104.6",
+  "version": "1.104.9",
   "archives": {
     "x86_64-linux": {
-      "url": "https://github.com/brave/brave-browser/releases/download/v1.104.6/brave-origin-nightly_1.104.6_amd64.deb",
-      "sha256": "6c4cd6db65a1d0e3ba956df249c3498d928c9bfad2a55149bb907b5a35829155"
+      "url": "https://github.com/brave/brave-browser/releases/download/v1.104.9/brave-origin-nightly_1.104.9_amd64.deb",
+      "sha256": "74338a1673ade19001318eaac3ba8c12ec3ede6f562b98ad2c61293ed9cd0c96"
     }
   }
 }
